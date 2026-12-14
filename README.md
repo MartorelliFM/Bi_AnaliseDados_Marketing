@@ -46,3 +46,28 @@ Antes da criação dos visuais, a base `dados\_marketing.csv` passou por auditor
 - **Padronização Visual:** Ajuste de tipografia, escala e alinhamento dos cartões e colunas para melhor legibilidade na tela.
 
 ![Visão Cliente Consolidada com Filtro por País](03%20-%20Segmentacao%20de%20dados%20Visao%20Cliente.png)
+
+## 📈 Indicadores e Análises — Aba: Visão Comportamento
+
+### Tratamento de Anomalias e Modelagem DAX
+- **Remoção de Outlier:** Identificação e exclusão de registro com valor extremo suspeito (`Salário Anual = 666.666`), evitando distorções na escala de análise de renda.
+- **Medida DAX (`Total_Gasto`):** Consolidação do gasto total por cliente somando todas as categorias de consumo (`Alimentos`, `Brinquedos`, `Eletrônicos`, `Móveis`, `Utilidades` e `Vestuário`):
+  ```dax
+  Total_Gasto = SUMX(
+      Db_marketing,
+      Db_marketing[Gasto com Alimentos] +
+      Db_marketing[Gasto com Brinquedos] +
+      Db_marketing[Gasto com Eletronicos] +
+      Db_marketing[Gasto com Moveis] +
+      Db_marketing[Gasto com Utilidades] +
+      Db_marketing[Gasto com Vestuario]
+  )
+### Impacto da Estrutura Familiar e Exploração Hierárquica
+- **Árvore Hierárquica (*Decomposition Tree*):** Detalha o gasto total acumulado (**1.204.809**) por **Estado Civil** — liderado por **Solteiro** (**707.515**), seguido por **Casado** (**319.107**) e **Divorciado** (**178.187**) — e seu desdobramento por **Escolaridade** (com destaque para **Curso Superior**, **Doutorado** e **Mestrado**).
+- **Total Gasto X Filhos em Casa:** Gráfico de colunas demonstrando que clientes sem filhos em casa (`0`) respondem pelo maior volume de consumo (**~1,04 Mi**), seguidos por famílias com `1` filho (**~0,16 Mi**).
+- **Total Gasto X Adolescentes em Casa:** Gráfico de colunas evidenciando maior gasto entre clientes sem adolescentes no domicílio (`0`, com **~0,71 Mi**), seguidos por domicílios com `1` adolescente (**~0,47 Mi**).
+
+### Interatividade e Filtros (Aba: Visão Comportamento)
+- **Segmentações de Dados Laterais:** Quatro filtros em lista suspensa posicionados à esquerda para cruzamento dinâmico por **Estado Civil**, **Escolaridade**, **Filhos em Casa** e **Adolescentes em Casa**.
+
+![Análise de Comportamento Familiar e Árvore Hierárquica](05%20-%20Visao%20Comportamento.png)
