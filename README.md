@@ -1,115 +1,84 @@
-# Dashboard Analítico de Marketing e Comportamento do Cliente — Power BI
+# 📊 Dashboard Analítico de Marketing e Comportamento do Cliente — Power BI
 
-Repositório com o dashboard interativo desenvolvido em Power BI para análise de perfil demográfico, desempenho de campanhas e comportamento de compra por canal a partir de dados de marketing.
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge)
 
----
-
-## 🔄 Tratamento e Qualidade de Dados (ETL)
-
-Antes da criação dos visuais, a base `dados\_marketing.csv` passou por auditoria de qualidade no Power Query:
-
-- **Validação Estrutural:** Conferência do reconhecimento automático dos cabeçalhos das colunas.
-
-- **Integridade dos Registros:** Verificação de ausência de células vazias, erros de tipagem e unicidade da chave `ID`.
+Dashboard interativo desenvolvido no **Microsoft Power BI** para análise do perfil demográfico, comportamento de consumo, efetividade de campanhas promocionais e desempenho geográfico por canal e ponto de venda a partir da base `dados_marketing.csv`.
 
 ---
 
-## 📊 Indicadores e Análises — Aba: Visão Cliente
+## 💡 Principais Insights de Negócio
+* **Perfil Predominante:** A base ativa conta com **1.999 clientes**, majoritariamente **solteiros (59,9%)** e com **ensino superior completo (50,0%)**, concentrando o maior volume de transações em **lojas físicas (11,59 Mil compras)**, seguidas pelo canal **Web (8.147 compras)**.
+* **Renda e Estrutura Familiar:** Existe correlação positiva direta entre salário anual e gasto total (**1,20 Mi** acumulados). Domicílios sem filhos respondem por **85,8% do volume financeiro (1,03 Mi)**, enquanto a presença de adolescentes tem impacto menor na redução do consumo (**0,47 Mi** com 1 adolescente contra **0,71 Mi** sem adolescentes).
+* **Conversão de Campanhas:** A taxa global de conversão nas campanhas é de **16,01%**, com forte viés de poder aquisitivo: clientes convertidos possuem média salarial anual **15,7% maior** (**59 Mil** contra **51 Mil** dos não convertidos).
+* **Liderança Geográfica:** Os **Estados Unidos** lideram tanto em base de clientes (~950) quanto em faturamento, impulsionados pelas categorias **Eletrônicos (~0,30 Mi)** e **Móveis (~0,16 Mi)**, atingindo recorde histórico em **2023 (~159 Mil)**.
 
-### Cartões de Resumo (KPIs)
+---
 
-- **Quantidade de Clientes:** 2 Mil
+## 🖥️ Páginas do Dashboard
 
-- **Média Salarial Anual:** 52,29 Mil
+O relatório é estruturado em **4 páginas analíticas** conectadas por uma **barra de navegação superior** e telas de fundo customizadas:
 
-- **Número de Compras na Loja:** 11,60 Mil
+### 1. Visão Cliente
+Panorama demográfico e volume de compras por canal de aquisição.
+* **Cartões de Resumo (KPIs):** Quantidade de Clientes (**1.999**), Média Salarial (**51,98 Mil**), Compras na Loja (**11,59 Mil**), Compras Web (**8.147**), Compras Catálogo (**5.270**) e Compras com Desconto (**4.661**).
+* **Perfil Demográfico:** Distribuição por **Escolaridade** (*Curso Superior*: 999, *Doutorado*: 437, *Mestrado*: 337, *Segundo Grau*: 177, *Primeiro Grau*: 49) e **Estado Civil** (*Solteiro*: 1.197, *Casado*: 522, *Divorciado*: 280).
+* **Interatividade:** Segmentação horizontal por **País** (*Alemanha*, *Argentina*, *Brasil*, *Chile*, *Espanha*, *Estados Unidos* e *Portugal*).
 
-- **Número de Compras na Web:** 8,15 Mil
+![Dashboard Marketing - Visão Cliente](Dash%20Marketing%20-%20Visao%20Cliente.jpg)
 
-- **Número de Compras via Catálogo:** 5,27 Mil
+---
 
-- **Número de Compras com Desconto:** 4,67 Mil
+### 2. Visão Comportamento
+Análise de poder aquisitivo, gasto acumulado e impacto da composição familiar.
+* **Total de Gasto por Salário Anual (Dispersão):** Evidencia a concentração de consumo entre faixas salariais de **30 Mil a 90 Mil**.
+* **Estrutura de Consumo por Perfil (Árvore Hierárquica):** Detalha o gasto total (**1.205 Mil**) por **Escolaridade** (*Curso Superior*: 618 Mil, *Doutorado*: 284 Mil, *Mestrado*: 208 Mil) e **Estado Civil** (*Solteiro*: 364 Mil, *Casado*: 171 Mil, *Divorciado*: 83 Mil).
+* **Impacto Familiar:** Comparativo de gastos por **Filhos em Casa** (`0`: 1,03 Mi | `1`: 0,17 Mi | `2`: 0,01 Mi) e **Adolescentes em Casa** (`0`: 0,71 Mi | `1`: 0,47 Mi | `2`: 0,02 Mi).
+* **Filtros Laterais:** Segmentações dinâmicas por *Estado Civil*, *Escolaridade*, *Filhos em Casa* e *Adolescentes em Casa*.
 
-![Cartões de Resumo - Visão Cliente](01%20-%20Cards.png)
+![Dashboard Marketing - Visão Comportamento](Dash%20Marketing%20-%20Visao%20Comportamento.jpg)
 
+---
 
-### Perfil Demográfico dos Clientes
-- **Título da Página:** *Análise de Campanhas de Marketing - Visão Cliente*
-- **Escolaridade dos Clientes:** Gráfico de colunas demonstrando que a base é majoritariamente composta por clientes com **Curso Superior** (~1.000), seguidos por **Doutorado** (~440), **Mestrado** (~340), **Segundo Grau** (~180) e **Primeiro Grau** (~50).
-- **Estado Civil dos Clientes:** Gráfico de colunas evidenciando predominância de clientes **Solteiros** (~1.200), seguidos por **Casados** (~520) e **Divorciados** (~280).
+### 3. Visão Campanhas
+Avaliação da efetividade das ações promocionais e perfil de conversão no site.
+* **Resultado das Campanhas (Pizza):** **16,01%** de adesão (`Sim` — 0,32 Mil) contra **83,99%** de não adesão (`Não` — 1,68 Mil).
+* **Efetividade X Nº de Filhos:** Comparativo de conversão por filhos no domicílio (`0`: 208 Sim / 936 Não; `1`: 110 Sim / 706 Não; `2`: 2 Sim / 37 Não).
+* **Comprou pelo Site (Matriz Hierárquica):** Cruza conversão (`Sim`/`Não`, com drill-down por *Estado Civil* e *País*) por *Escolaridade*, totalizando **1.703** compras via site entre convertidos e **8.946** entre não convertidos (**10.649** no total).
+* **Média Salarial X Resultado:** Comparativo entre compradores convertidos (**59 Mil**) e não convertidos (**51 Mil**).
 
-![Gráficos de Escolaridade e Estado Civil](02%20-%20Graficos%20Escolaridade%20e%20Estado%20civil.png)
+![Dashboard Marketing - Visão Campanhas](Dash%20Marketing%20-%20Visao%20Campanhas.jpg)
 
+---
 
-### Interatividade e Segmentação de Dados (Aba: Visão Cliente)
-- **Filtro por País:** Segmentação horizontal posicionada na base da página permitindo filtrar todos os indicadores por localidade (**Alemanha**, **Argentina**, **Brasil**, **Chile**, **Espanha**, **Estados Unidos** e **Portugal**), além da opção **Selecionar tudo**.
-- **Padronização Visual:** Ajuste de tipografia, escala e alinhamento dos cartões e colunas para melhor legibilidade na tela.
+### 4. Visão Pontos de Venda
+Desempenho geográfico por categoria de produto e evolução temporal.
+* **Total de Gastos em Diferentes Categorias Por País (Colunas Agrupadas e Linhas):** Compara faturamento nas 6 categorias e volume de clientes por país, destacando **Estados Unidos**, **Espanha** e **Chile**.
+* **Total de Gastos Por Ano e País (Linhas):** Série histórica de **2018 a 2023**, evidenciando o crescimento dos **Estados Unidos** (pico de ~143 Mil em 2020, retração em 2021 para ~68 Mil e recorde em 2023 com ~159 Mil).
 
-![Visão Cliente Consolidada com Filtro por País](03%20-%20Segmentacao%20de%20dados%20Visao%20Cliente.png)
+![Dashboard Marketing - Visão Pontos de Venda](Dash%20Marketing%20-%20Visao%20Pontos%20de%20Venda.jpg)
 
-## 📈 Indicadores e Análises — Aba: Visão Comportamento
+---
 
-### Tratamento de Anomalias e Modelagem DAX
-- **Remoção de Outlier:** Identificação e exclusão de registro com valor extremo suspeito (`Salário Anual = 666.666`), evitando distorções na escala de análise de renda.
-- **Medida DAX (`Total_Gasto`):** Consolidação do gasto total por cliente somando todas as categorias de consumo (`Alimentos`, `Brinquedos`, `Eletrônicos`, `Móveis`, `Utilidades` e `Vestuário`):
-  ```dax
-  Total_Gasto = SUMX(
-      Db_marketing,
-      Db_marketing[Gasto com Alimentos] +
-      Db_marketing[Gasto com Brinquedos] +
-      Db_marketing[Gasto com Eletronicos] +
-      Db_marketing[Gasto com Moveis] +
-      Db_marketing[Gasto com Utilidades] +
-      Db_marketing[Gasto com Vestuario]
-  )
-### Impacto da Estrutura Familiar e Exploração Hierárquica
-- **Árvore Hierárquica (*Decomposition Tree*):** Detalha o gasto total acumulado (**1.204.809**) por **Estado Civil** — liderado por **Solteiro** (**707.515**), seguido por **Casado** (**319.107**) e **Divorciado** (**178.187**) — e seu desdobramento por **Escolaridade** (com destaque para **Curso Superior**, **Doutorado** e **Mestrado**).
-- **Total Gasto X Filhos em Casa:** Gráfico de colunas demonstrando que clientes sem filhos em casa (`0`) respondem pelo maior volume de consumo (**~1,04 Mi**), seguidos por famílias com `1` filho (**~0,16 Mi**).
-- **Total Gasto X Adolescentes em Casa:** Gráfico de colunas evidenciando maior gasto entre clientes sem adolescentes no domicílio (`0`, com **~0,71 Mi**), seguidos por domicílios com `1` adolescente (**~0,47 Mi**).
+## 🛠️ Tratamento de Dados (ETL) e Modelagem DAX
 
-### Interatividade e Filtros (Aba: Visão Comportamento)
-- **Segmentações de Dados Laterais:** Quatro filtros em lista suspensa posicionados à esquerda para cruzamento dinâmico por **Estado Civil**, **Escolaridade**, **Filhos em Casa** e **Adolescentes em Casa**.
+### Power Query (ETL)
+* **Auditoria Estrutural:** Validação de cabeçalhos, tipagem de dados, ausência de valores nulos e unicidade da chave `ID`.
+* **Remoção de Outlier:** Exclusão de registro anômalo extremo (`Salário Anual = 666.666`), ajustando a amostra para **1.999 clientes válidos** e eliminando distorções na média salarial e na dispersão.
+* **Padronização Semântica (`Comprou`):** Conversão da coluna `Comprou` para texto e substituição dos valores `1` e `0` por **`Sim`** e **`Não`** para leitura executiva em gráficos e matrizes.
 
-![Análise de Comportamento Familiar e Árvore Hierárquica](04%20-%20Visao%20Comportamento.png)
+### Medida DAX
+* **`Total_Gasto`:** Consolidação do gasto total acumulado por cliente nas 6 categorias de consumo:
 
-## 🎯 Indicadores e Análises — Aba: Visão Campanhas
-
-### Ajuste de Tipagem (ETL)
-- **Categorização da Coluna `Comprou`:** Conversão do tipo de dado da coluna `Comprou` de numérico para texto (categórico), garantindo a correta segmentação entre clientes convertidos (`1`) e não convertidos (`0`).
-
-### Performance e Perfil de Conversão
-- **Título da Página:** *Análise de Campanhas de Marketing - Visão da Performance das Campanhas de Marketing*
-- **Comprou nas Campanhas (Gráfico de Pizza):** Aponta uma taxa de conversão de **16,01%** (**0,32 Mil** clientes compraram - categoria `1`) contra **83,99%** (**1,68 Mil** clientes não compraram - categoria `0`).
-- **Média Salário Anual de quem Comprou (Gráfico de Colunas):** Demonstra que os clientes que aderiram às campanhas (`1`) apresentam média salarial anual mais elevada (**~59,5 Mil**) frente aos não compradores (`0`, com **~50,8 Mil**).
-
-![Análise de Performance das Campanhas](05%20-%20Nova%20tela%20Visao%20Campanhas.png)
-
-## 🎯 Indicadores e Análises — Aba: Visão Campanhas
-
-### Tratamento Semântico (Power Query)
-- **Padronização de Rótulos (`Comprou`):** Substituição dos valores binários `1` e `0` por **`Sim`** e **`Não`** diretamente no Power Query, tornando os rótulos, legendas e matrizes autoexplicativos para o usuário final.
-
-### Performance, Perfil Demográfico e Matriz de Compras
-- **Título da Página:** *Análise de Campanhas de Marketing - Visão da Performance das Campanhas de Marketing*
-- **Resultado das Campanhas de Marketing (Gráfico de Pizza):** Taxa de conversão geral de **16,01%** (**0,32 Mil** clientes responderam `Sim`) contra **83,99%** (**1,68 Mil** clientes `Não`).
-- **Efetividade da Campanha X Nº de Filhos (Gráfico de Colunas Agrupadas):** Compara a adesão às campanhas por quantidade de filhos no domicílio (`0` filhos: **208 Sim** / **936 Não**; `1` filho: **110 Sim** / **706 Não**; `2` filhos: **2 Sim** / **37 Não**).
-- **Comprou pelo Site (Matriz Hierárquica):** Cruza a adesão às campanhas (`Sim` / `Não`, com expansão hierárquica por **Estado Civil** e **País**) nas linhas contra **Escolaridade** nas colunas, exibindo totais verticais e horizontais (**1.703** compras registradas para clientes que aderiram às campanhas contra **8.946** para os que não aderiram, totalizando **10.649**).
-- **Média Salário Anual X Resultado das Campanhas (Gráfico de Colunas):** Evidencia que os clientes convertidos (`Sim`) possuem média salarial anual superior (**59 Mil**) frente aos não convertidos (`Não`, com **51 Mil**).
-
-### Interatividade, Filtros e Padronização Visual
-- **Segmentações de Dados Laterais:** Cinco filtros suspensos dedicados para cruzamento dinâmico por **Comprou?**, **Estado Civil**, **Escolaridade**, **País** e **Contagem de Filhos**.
-- **Navegação e Design:** Inclusão de botão interativo de navegação no canto superior esquerdo e padronização completa de fontes, alinhamento e transparência dos visuais.
-
-![Visão Final - Performance das Campanhas de Marketing](06%20-%20Tela%20Final%20-%20Visao%20Campanhas.png)
-
-## 📍 Indicadores e Análises — Aba: Visão Pontos de Venda
-
-### Desempenho Geográfico por Categoria e Evolução Temporal
-- **Título da Página:** *Análise de Campanhas de Marketing - Visão dos Padrões de Compra Por Ponto de Venda*
-- **Total de Gastos em Diferentes Categorias Por País (Colunas Agrupadas e Linhas):** Evidencia a liderança expressiva dos **Estados Unidos** em volume financeiro (impulsionada principalmente pelas categorias **Eletrônicos**, com ~0,30 Mi, e **Móveis**, com ~0,16 Mi), acompanhada pela linha de **Clientes no País** (~950 clientes nos EUA), seguidos por **Espanha**, **Chile**, **Brasil**, **Argentina**, **Portugal** e **Alemanha**.
-- **Total de Gastos Por Ano e País (Gráfico de Linhas):** Acompanha a evolução histórica de **2018 a 2023**, destacando a trajetória de crescimento dos **Estados Unidos** (atingindo pico de ~143 Mil em 2020, recuando para ~68 Mil em 2021 e alcançando o maior patamar da série em 2023 com ~159 Mil), seguidos por **Espanha** e **Chile** na faixa intermediária.
-
-### Navegação e Interatividade
-- **Botão de Retorno:** Botão interativo posicionado no canto superior esquerdo para navegação fluida entre as páginas do relatório.
-
-![Visão Final - Padrões de Compra Por Ponto de Venda](07%20-%20Tela%20Final%20-%20Visao%20Pontos%20de%20Venda.png)
+```dax
+Total_Gasto = SUMX(
+    Db_marketing,
+    Db_marketing[Gasto com Alimentos] +
+    Db_marketing[Gasto com Brinquedos] +
+    Db_marketing[Gasto com Eletronicos] +
+    Db_marketing[Gasto com Moveis] +
+    Db_marketing[Gasto com Utilidades] +
+    Db_marketing[Gasto com Vestuario]
+)
