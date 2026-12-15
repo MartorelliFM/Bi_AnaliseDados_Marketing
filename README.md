@@ -83,3 +83,21 @@ Antes da criação dos visuais, a base `dados\_marketing.csv` passou por auditor
 - **Média Salário Anual de quem Comprou (Gráfico de Colunas):** Demonstra que os clientes que aderiram às campanhas (`1`) apresentam média salarial anual mais elevada (**~59,5 Mil**) frente aos não compradores (`0`, com **~50,8 Mil**).
 
 ![Análise de Performance das Campanhas](05%20-%20Nova%20tela%20Visao%20Campanhas.png)
+
+## 🎯 Indicadores e Análises — Aba: Visão Campanhas
+
+### Tratamento Semântico (Power Query)
+- **Padronização de Rótulos (`Comprou`):** Substituição dos valores binários `1` e `0` por **`Sim`** e **`Não`** diretamente no Power Query, tornando os rótulos, legendas e matrizes autoexplicativos para o usuário final.
+
+### Performance, Perfil Demográfico e Matriz de Compras
+- **Título da Página:** *Análise de Campanhas de Marketing - Visão da Performance das Campanhas de Marketing*
+- **Resultado das Campanhas de Marketing (Gráfico de Pizza):** Taxa de conversão geral de **16,01%** (**0,32 Mil** clientes responderam `Sim`) contra **83,99%** (**1,68 Mil** clientes `Não`).
+- **Efetividade da Campanha X Nº de Filhos (Gráfico de Colunas Agrupadas):** Compara a adesão às campanhas por quantidade de filhos no domicílio (`0` filhos: **208 Sim** / **936 Não**; `1` filho: **110 Sim** / **706 Não**; `2` filhos: **2 Sim** / **37 Não**).
+- **Comprou pelo Site (Matriz Hierárquica):** Cruza a adesão às campanhas (`Sim` / `Não`, com expansão hierárquica por **Estado Civil** e **País**) nas linhas contra **Escolaridade** nas colunas, exibindo totais verticais e horizontais (**1.703** compras registradas para clientes que aderiram às campanhas contra **8.946** para os que não aderiram, totalizando **10.649**).
+- **Média Salário Anual X Resultado das Campanhas (Gráfico de Colunas):** Evidencia que os clientes convertidos (`Sim`) possuem média salarial anual superior (**59 Mil**) frente aos não convertidos (`Não`, com **51 Mil**).
+
+### Interatividade, Filtros e Padronização Visual
+- **Segmentações de Dados Laterais:** Cinco filtros suspensos dedicados para cruzamento dinâmico por **Comprou?**, **Estado Civil**, **Escolaridade**, **País** e **Contagem de Filhos**.
+- **Navegação e Design:** Inclusão de botão interativo de navegação no canto superior esquerdo e padronização completa de fontes, alinhamento e transparência dos visuais.
+
+![Visão Final - Performance das Campanhas de Marketing](06%20-%20Tela%20Final%20-%20Visao%20Campanhas.png)
