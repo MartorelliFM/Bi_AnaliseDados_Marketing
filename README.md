@@ -70,4 +70,16 @@ Antes da criação dos visuais, a base `dados\_marketing.csv` passou por auditor
 ### Interatividade e Filtros (Aba: Visão Comportamento)
 - **Segmentações de Dados Laterais:** Quatro filtros em lista suspensa posicionados à esquerda para cruzamento dinâmico por **Estado Civil**, **Escolaridade**, **Filhos em Casa** e **Adolescentes em Casa**.
 
-![Análise de Comportamento Familiar e Árvore Hierárquica](05%20-%20Visao%20Comportamento.png)
+![Análise de Comportamento Familiar e Árvore Hierárquica](04%20-%20Visao%20Comportamento.png)
+
+## 🎯 Indicadores e Análises — Aba: Visão Campanhas
+
+### Ajuste de Tipagem (ETL)
+- **Categorização da Coluna `Comprou`:** Conversão do tipo de dado da coluna `Comprou` de numérico para texto (categórico), garantindo a correta segmentação entre clientes convertidos (`1`) e não convertidos (`0`).
+
+### Performance e Perfil de Conversão
+- **Título da Página:** *Análise de Campanhas de Marketing - Visão da Performance das Campanhas de Marketing*
+- **Comprou nas Campanhas (Gráfico de Pizza):** Aponta uma taxa de conversão de **16,01%** (**0,32 Mil** clientes compraram - categoria `1`) contra **83,99%** (**1,68 Mil** clientes não compraram - categoria `0`).
+- **Média Salário Anual de quem Comprou (Gráfico de Colunas):** Demonstra que os clientes que aderiram às campanhas (`1`) apresentam média salarial anual mais elevada (**~59,5 Mil**) frente aos não compradores (`0`, com **~50,8 Mil**).
+
+![Análise de Performance das Campanhas](05%20-%20Nova%20tela%20Visao%20Campanhas.png)
