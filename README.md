@@ -101,3 +101,15 @@ Antes da criação dos visuais, a base `dados\_marketing.csv` passou por auditor
 - **Navegação e Design:** Inclusão de botão interativo de navegação no canto superior esquerdo e padronização completa de fontes, alinhamento e transparência dos visuais.
 
 ![Visão Final - Performance das Campanhas de Marketing](06%20-%20Tela%20Final%20-%20Visao%20Campanhas.png)
+
+## 📍 Indicadores e Análises — Aba: Visão Pontos de Venda
+
+### Desempenho Geográfico por Categoria e Evolução Temporal
+- **Título da Página:** *Análise de Campanhas de Marketing - Visão dos Padrões de Compra Por Ponto de Venda*
+- **Total de Gastos em Diferentes Categorias Por País (Colunas Agrupadas e Linhas):** Evidencia a liderança expressiva dos **Estados Unidos** em volume financeiro (impulsionada principalmente pelas categorias **Eletrônicos**, com ~0,30 Mi, e **Móveis**, com ~0,16 Mi), acompanhada pela linha de **Clientes no País** (~950 clientes nos EUA), seguidos por **Espanha**, **Chile**, **Brasil**, **Argentina**, **Portugal** e **Alemanha**.
+- **Total de Gastos Por Ano e País (Gráfico de Linhas):** Acompanha a evolução histórica de **2018 a 2023**, destacando a trajetória de crescimento dos **Estados Unidos** (atingindo pico de ~143 Mil em 2020, recuando para ~68 Mil em 2021 e alcançando o maior patamar da série em 2023 com ~159 Mil), seguidos por **Espanha** e **Chile** na faixa intermediária.
+
+### Navegação e Interatividade
+- **Botão de Retorno:** Botão interativo posicionado no canto superior esquerdo para navegação fluida entre as páginas do relatório.
+
+![Visão Final - Padrões de Compra Por Ponto de Venda](07%20-%20Tela%20Final%20-%20Visao%20Pontos%20de%20Venda.png)
